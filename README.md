@@ -1,0 +1,1 @@
+This project is a WPF Desktop Application built with .NET 6.0 that serves as a database management tool. It utilizes a Red-Black Tree (RBTree) data structure to store and manage person records efficiently, ensuring balanced search operations.
